@@ -1,0 +1,65 @@
+text,label,customer_id
+"áo khoác bị lỗi tôi muốn đổi cái khác",doi_tra,KH5001
+"Làm sao xóa tài khoản đã tạo ở Vinh",tai_khoan,KH5004
+"Nhờ shop giao tai nghe trước thứ Bảy được không ạ",giao_hang,KH5006
+"Mã giảm giá không dùng được khi trả tiền tai nghe",thanh_toan,KH5009
+"Tôi chuyển khoản rồi mà đơn 70476 vẫn báo chờ thanh toán ạ?",thanh_toan,KH5012
+"Đà Nẵng có giao trong ngày không shop",giao_hang,KH5019
+"Làm sao xóa tài khoản đã tạo ở Đà Nẵng",tai_khoan,KH5021
+"Shop có nhận tiền mặt ở Quy Nhơn không",thanh_toan,KH5025
+"Vinh có giao trong ngày không shop",giao_hang,KH5028
+"không nhận được mã xác nhận từ thứ hai",tai_khoan,KH5030
+"Hạn đổi hàng của nồi chiên là mấy ngày vậy",doi_tra,KH5034
+"Shop có nhận tiền mặt ở Đà Lạt không",thanh_toan,KH5038
+"Shop cho hoàn áo khoác đã mở hộp không",doi_tra,KH5040
+"Hạn đổi hàng của đèn bàn là mấy ngày vậy",doi_tra,KH5055
+"Chuột không dây không giống hình, mình không lấy nữa",doi_tra,KH5057
+"Cần hóa đơn VAT cho mã 72653",thanh_toan,KH5060
+"Có trả góp khi mua áo khoác không ạ?",thanh_toan,KH5063
+"Mình không đăng nhập được trưa nay",tai_khoan,KH5066
+"mình không đăng nhập được hôm qua",tai_khoan,KH5069
+"Mình lỡ trả tiền tai nghe hai lần, hoàn giúp mình",thanh_toan,KH5072
+"Mã giảm giá không dùng được khi trả tiền bình nước",thanh_toan,KH5079
+"Nhờ shop giao balo trước cuối tuần được không ạ",giao_hang,KH5082
+"Nhờ shop giao nồi chiên trước hôm qua được không ạ",giao_hang,KH5085
+"Nhờ shop giao bình nước trước trưa nay được không ạ",giao_hang,KH5089
+"Bình nước không giống hình, mình không lấy nữa",doi_tra,KH5091
+"Hạn đổi hàng của balo là mấy ngày vậy",doi_tra,KH5097
+"Shop cho hoàn tai nghe đã mở hộp không",doi_tra,KH5099
+"đơn 53953 của tôi bao giờ giao tới đà lạt ?",giao_hang,KH5105
+"Tôi muốn đổi giờ nhận đơn 18945 sang sáng mai ạ?",giao_hang,KH5109
+"Nhờ shop giao balo trước hôm qua được không ạ",giao_hang,KH5111
+"Mình không đăng nhập được thứ Hai",tai_khoan,KH5115
+"Cần hóa đơn VAT cho mã 28426",thanh_toan,KH5117
+"Shop gửi lại mã OTP giúp mình, thứ Hai chưa thấy",tai_khoan,KH5122
+"Mã giảm giá không dùng được khi trả tiền váy hoa",thanh_toan,KH5131
+"Shop có nhận tiền mặt ở Đà Nẵng không",thanh_toan,KH5134
+"Làm sao xóa tài khoản đã tạo ở Quy Nhơn",tai_khoan,KH5135
+"có trả góp khi mua ốp lưng không ?",thanh_toan,KH5139
+"Nhờ shop giao áo khoác trước tối nay được không ạ",giao_hang,KH5151
+"Shop gửi lại mã OTP giúp mình, hôm qua chưa thấy",tai_khoan,KH5153
+"Nhờ shop giao giày chạy bộ trước tuần trước được không ạ",giao_hang,KH5156
+"Tôi quên mật khẩu, số điện thoại ở Đà Lạt đã đổi ạ?",tai_khoan,KH5159
+"Mình mua nồi chiên bị rách, shop xử lý giúp",doi_tra,KH5166
+"Mình không đăng nhập được cuối tuần",tai_khoan,KH5169
+"Shop có nhận tiền mặt ở Nha Trang không",thanh_toan,KH5172
+"Kiện hàng 52536 đang ở đâu rồi shop?",giao_hang,KH5177
+"tôi quên mật khẩu số điện thoại ở hải phòng đã đổi",tai_khoan,KH5181
+"Kiện hàng 44047 đang ở đâu rồi shop?",giao_hang,KH5185
+"Shop cho hoàn bình nước đã mở hộp không",doi_tra,KH5187
+"Kiện hàng 36016 đang ở đâu rồi shop?",giao_hang,KH5190
+"Shop gửi lại mã OTP giúp mình, tuần trước chưa thấy",tai_khoan,KH5192
+"Kiện hàng 22648 đang ở đâu rồi shop?",giao_hang,KH5196
+"Cần hóa đơn VAT cho mã 73839",thanh_toan,KH5200
+"Tôi chuyển khoản rồi mà đơn 49260 vẫn báo chờ thanh toán ạ?",thanh_toan,KH5205
+"Mình mua ốp lưng bị rách, shop xử lý giúp",doi_tra,KH5209
+"Mã giảm giá không dùng được khi trả tiền giày chạy bộ",thanh_toan,KH5213
+"Shop cho hoàn balo đã mở hộp không",doi_tra,KH5216
+"Mình lỡ trả tiền balo hai lần, hoàn giúp mình",thanh_toan,KH5229
+"Mình mua balo bị rách, shop xử lý giúp",doi_tra,KH5232
+"Cần hóa đơn VAT cho mã 15305",thanh_toan,KH5235
+"Mình lỡ trả tiền nồi chiên hai lần, hoàn giúp mình",thanh_toan,KH5244
+"Kiện hàng 70172 đang ở đâu rồi shop?",giao_hang,KH1215
+"Shipper hẹn giao tuần trước mà không tới",giao_hang,KH1215
+"Mình không đăng nhập được tuần trước",tai_khoan,KH1171
+"Biên Hòa có giao trong ngày không shop",giao_hang,KH5269
