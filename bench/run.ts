@@ -4,6 +4,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { audit, effect, type Row } from '../src/engine/audit'
 import { closest, jaccard, shingles } from '../src/engine/near'
+import { parseTable } from '../src/table'
 
 const root = process.env.DATASETS ?? join(import.meta.dirname, 'cache')
 const get = (repo: string, file: string) => {
@@ -12,7 +13,7 @@ const get = (repo: string, file: string) => {
   return readFileSync(join(dir, file), 'utf8').replace(/\r/g, '').trim()
 }
 const pairs = (repo: string, dir: string, part: string): Row[] => { const label = get(repo, `${dir}/${part}/label`).split('\n'); return get(repo, `${dir}/${part}/seq.in`).split('\n').map((text, i) => ({ text, label: label[i]!, group: '' })) }
-const banking = (part: string): Row[] => get('PolyAI-LDN/task-specific-datasets', `banking_data/${part}.csv`).split(/\n(?=[^\n]*,[\w?]+(?:\n|$))/).slice(1).map((l) => { const i = l.lastIndexOf(','); return { text: l.slice(0, i).replace(/^"|"$/g, ''), label: l.slice(i + 1), group: '' } })
+const banking = (part: string): Row[] => parseTable(get('PolyAI-LDN/task-specific-datasets', `banking_data/${part}.csv`), 'x.csv').rows.map(([text, label]) => ({ text: text!, label: label!, group: '' }))
 const clinc = JSON.parse(get('clinc/oos-eval', 'data/data_full.json')) as Record<string, [string, string][]>
 const rows = (part: string): Row[] => clinc[part]!.map(([text, label]) => ({ text, label, group: '' }))
 
