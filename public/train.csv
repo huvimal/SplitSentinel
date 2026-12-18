@@ -1,0 +1,242 @@
+text,label,customer_id
+"Áo khoác bị lỗi, tôi muốn đổi cái khác",doi_tra,KH1252
+"Bình nước bị lỗi, tôi muốn đổi cái khác",doi_tra,KH1454
+"Thẻ bị trừ tiền hai lần cho đơn 41617",thanh_toan,KH1259
+"Tôi chuyển khoản rồi mà đơn 70476 vẫn báo chờ thanh toán",thanh_toan,KH1520
+"Ví điện tử báo lỗi khi mua tai nghe",thanh_toan,KH1120
+"Không nhận được mã xác nhận từ cuối tuần",tai_khoan,KH1215
+"Tôi quên mật khẩu, số điện thoại ở Quy Nhơn đã đổi",tai_khoan,KH1071
+"Tôi chuyển khoản rồi mà đơn 45212 vẫn báo chờ thanh toán",thanh_toan,KH1487
+"Mình mua bình nước bị rách, shop xử lý giúp",doi_tra,KH3108
+"Trả giày chạy bộ thì bao lâu nhận lại tiền?",doi_tra,KH1171
+"Tôi muốn đổi giờ nhận đơn 40970 sang hôm qua",giao_hang,KH1292
+"Shop có nhận tiền mặt ở Huế không",thanh_toan,KH3077
+"Đơn 86233 của tôi bao giờ giao tới Biên Hòa?",giao_hang,KH1276
+"Đơn 59067 của tôi bao giờ giao tới Thủ Đức?",giao_hang,KH1459
+"Trả váy hoa thì bao lâu nhận lại tiền?",doi_tra,KH1196
+"Váy hoa bị lỗi, tôi muốn đổi cái khác",doi_tra,KH1101
+"Thẻ bị trừ tiền hai lần cho đơn 93554",thanh_toan,KH1384
+"Shop cho hoàn váy hoa đã mở hộp không",doi_tra,KH3096
+"Shop cho hoàn chuột không dây đã mở hộp không",doi_tra,KH3051
+"Trả bình nước thì bao lâu nhận lại tiền?",doi_tra,KH1536
+"Trả ốp lưng thì bao lâu nhận lại tiền?",doi_tra,KH1212
+"Tôi nhận sai màu giày chạy bộ, cho tôi trả lại",doi_tra,KH1168
+"Nhờ shop giao balo trước thứ Hai được không ạ",giao_hang,KH3132
+"Sao đơn 34152 đi Biên Hòa mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1224
+"Shop cho hoàn ốp lưng đã mở hộp không",doi_tra,KH3086
+"Đơn 83431 của tôi bao giờ giao tới Hải Phòng?",giao_hang,KH1414
+"Tôi chuyển khoản rồi mà đơn 39562 vẫn báo chờ thanh toán",thanh_toan,KH1181
+"Đơn 39704 của tôi bao giờ giao tới Biên Hòa?",giao_hang,KH1312
+"Không nhận được mã xác nhận từ thứ Bảy",tai_khoan,KH1041
+"Tôi chuyển khoản rồi mà đơn 45175 vẫn báo chờ thanh toán",thanh_toan,KH1529
+"Sao đơn 85483 đi Hải Phòng mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1174
+"Đơn 68570 của tôi bao giờ giao tới Huế?",giao_hang,KH1515
+"Đổi giày chạy bộ size lớn hơn có mất phí không?",doi_tra,KH1248
+"Tôi quên mật khẩu, số điện thoại ở Cần Thơ đã đổi",tai_khoan,KH1129
+"Tôi muốn đổi giờ nhận đơn 56640 sang thứ Bảy",giao_hang,KH1263
+"Ví điện tử báo lỗi khi mua áo khoác",thanh_toan,KH1425
+"Hạn đổi hàng của áo khoác là mấy ngày vậy",doi_tra,KH3151
+"Không nhận được mã xác nhận từ thứ Hai",tai_khoan,KH1346
+"Shop có nhận tiền mặt ở Vinh không",thanh_toan,KH3143
+"Ví điện tử báo lỗi khi mua ốp lưng",thanh_toan,KH1319
+"Tôi nhận sai màu nồi chiên, cho tôi trả lại",doi_tra,KH1103
+"Đổi địa chỉ mặc định sang Cần Thơ giúp tôi",tai_khoan,KH1316
+"Tôi chuyển khoản rồi mà đơn 78940 vẫn báo chờ thanh toán",thanh_toan,KH1387
+"Sao đơn 96205 đi Đà Nẵng mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1301
+"Có trả góp khi mua áo khoác không?",thanh_toan,KH1158
+"Đơn 77669 của tôi bao giờ giao tới Nha Trang?",giao_hang,KH1179
+"Đơn 74050 của tôi bao giờ giao tới Thủ Đức?",giao_hang,KH1023
+"Shop có nhận tiền mặt ở Thủ Đức không",thanh_toan,KH3128
+"Đơn 21174 của tôi bao giờ giao tới Cần Thơ?",giao_hang,KH1051
+"Shop có nhận tiền mặt ở Biên Hòa không",thanh_toan,KH3003
+"Đổi địa chỉ mặc định sang Quy Nhơn giúp tôi",tai_khoan,KH1091
+"Thẻ bị trừ tiền hai lần cho đơn 95542",thanh_toan,KH1532
+"Tôi muốn đổi giờ nhận đơn 69735 sang thứ Bảy",giao_hang,KH1517
+"Tôi chuyển khoản rồi mà đơn 19096 vẫn báo chờ thanh toán",thanh_toan,KH1427
+"Thẻ bị trừ tiền hai lần cho đơn 47689",thanh_toan,KH1274
+"Trả tai nghe thì bao lâu nhận lại tiền?",doi_tra,KH1539
+"Tôi quên mật khẩu, số điện thoại ở Thủ Đức đã đổi",tai_khoan,KH1289
+"Tôi muốn đổi giờ nhận đơn 56796 sang tuần trước",giao_hang,KH1028
+"Tôi chuyển khoản rồi mà đơn 96485 vẫn báo chờ thanh toán",thanh_toan,KH1480
+"Kiện hàng 62108 đang ở đâu rồi shop?",giao_hang,KH3166
+"Có trả góp khi mua chuột không dây không?",thanh_toan,KH1119
+"Đà Lạt có giao trong ngày không shop",giao_hang,KH3021
+"Có trả góp khi mua tai nghe không?",thanh_toan,KH1087
+"Phí giao hàng về Biên Hòa là bao nhiêu?",giao_hang,KH1355
+"Tôi chuyển khoản rồi mà đơn 63454 vẫn báo chờ thanh toán",thanh_toan,KH1133
+"Có trả góp khi mua váy hoa không?",thanh_toan,KH1185
+"Sao đơn 38981 đi Cần Thơ mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1241
+"Sao đơn 77994 đi Đà Lạt mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1194
+"Đổi balo size lớn hơn có mất phí không?",doi_tra,KH1233
+"Tôi muốn đổi giờ nhận đơn 83913 sang trưa nay",giao_hang,KH1504
+"Thẻ bị trừ tiền hai lần cho đơn 65496",thanh_toan,KH1038
+"Sao đơn 41658 đi Nha Trang mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1439
+"Tôi quên mật khẩu, số điện thoại ở Biên Hòa đã đổi",tai_khoan,KH1304
+"Shipper hẹn giao hôm qua mà không tới",giao_hang,KH3072
+"Mình không đăng nhập được hôm qua",tai_khoan,KH3119
+"Váy hoa không giống hình, mình không lấy nữa",doi_tra,KH3103
+"Đổi địa chỉ mặc định sang Đà Lạt giúp tôi",tai_khoan,KH1024
+"Số điện thoại cũ mất rồi, vào tài khoản cách nào",tai_khoan,KH3024
+"Sao đơn 92073 đi Nha Trang mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1280
+"Nhờ shop giao nồi chiên trước tuần trước được không ạ",giao_hang,KH3106
+"Đổi váy hoa size lớn hơn có mất phí không?",doi_tra,KH1086
+"Thẻ bị trừ tiền hai lần cho đơn 81328",thanh_toan,KH1442
+"Mình mua áo khoác bị rách, shop xử lý giúp",doi_tra,KH3045
+"Tôi chuyển khoản rồi mà đơn 12142 vẫn báo chờ thanh toán",thanh_toan,KH1202
+"Kiện hàng 27396 đang ở đâu rồi shop?",giao_hang,KH3050
+"Tôi muốn đổi giờ nhận đơn 18945 sang sáng mai",giao_hang,KH1221
+"Thẻ bị trừ tiền hai lần cho đơn 40502",thanh_toan,KH1403
+"Phí giao hàng về Đà Lạt là bao nhiêu?",giao_hang,KH1287
+"Thẻ bị trừ tiền hai lần cho đơn 73496",thanh_toan,KH1295
+"Ốp lưng bị lỗi, tôi muốn đổi cái khác",doi_tra,KH1307
+"Tài khoản bị khóa từ thứ Hai, mở lại giúp tôi",tai_khoan,KH1334
+"Nhờ shop giao đèn bàn trước thứ Bảy được không ạ",giao_hang,KH3094
+"Ví điện tử báo lỗi khi mua đèn bàn",thanh_toan,KH1251
+"Đổi áo khoác size lớn hơn có mất phí không?",doi_tra,KH1114
+"Giày chạy bộ không giống hình, mình không lấy nữa",doi_tra,KH3169
+"Thẻ bị trừ tiền hai lần cho đơn 94835",thanh_toan,KH1475
+"Làm sao xóa tài khoản đã tạo ở Thủ Đức",tai_khoan,KH3033
+"Sao đơn 89351 đi Thủ Đức mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1066
+"Huế có giao trong ngày không shop",giao_hang,KH3002
+"Kiện hàng 15427 đang ở đâu rồi shop?",giao_hang,KH3138
+"Đổi địa chỉ mặc định sang Đà Nẵng giúp tôi",tai_khoan,KH1341
+"Tôi nhận sai màu đèn bàn, cho tôi trả lại",doi_tra,KH1452
+"Đổi tai nghe size lớn hơn có mất phí không?",doi_tra,KH1033
+"Sao đơn 33304 đi Đà Lạt mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1063
+"Nhờ shop giao nồi chiên trước tối nay được không ạ",giao_hang,KH3100
+"Tôi quên mật khẩu, số điện thoại ở Đà Nẵng đã đổi",tai_khoan,KH1017
+"Đèn bàn bị lỗi, tôi muốn đổi cái khác",doi_tra,KH1483
+"Kiện hàng 23278 đang ở đâu rồi shop?",giao_hang,KH3030
+"Mã giảm giá không dùng được khi trả tiền chuột không dây",thanh_toan,KH3154
+"Mình lỡ trả tiền bình nước hai lần, hoàn giúp mình",thanh_toan,KH3007
+"Balo bị lỗi, tôi muốn đổi cái khác",doi_tra,KH1268
+"Đơn 53953 của tôi bao giờ giao tới Đà Lạt?",giao_hang,KH1208
+"Sao đơn 10603 đi Quy Nhơn mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1077
+"Tôi muốn đổi giờ nhận đơn 27997 sang cuối tuần",giao_hang,KH1257
+"Thẻ bị trừ tiền hai lần cho đơn 54691",thanh_toan,KH1413
+"Đèn bàn không giống hình, mình không lấy nữa",doi_tra,KH3137
+"Kiện hàng 87025 đang ở đâu rồi shop?",giao_hang,KH3173
+"Balo không giống hình, mình không lấy nữa",doi_tra,KH3043
+"Ví điện tử báo lỗi khi mua nồi chiên",thanh_toan,KH1395
+"Đơn 60848 của tôi bao giờ giao tới Cần Thơ?",giao_hang,KH1105
+"Tôi chuyển khoản rồi mà đơn 59681 vẫn báo chờ thanh toán",thanh_toan,KH1463
+"Thẻ bị trừ tiền hai lần cho đơn 80343",thanh_toan,KH1469
+"Nhờ shop giao giày chạy bộ trước thứ Bảy được không ạ",giao_hang,KH3090
+"Mình lỡ trả tiền giày chạy bộ hai lần, hoàn giúp mình",thanh_toan,KH3131
+"Tôi nhận sai màu áo khoác, cho tôi trả lại",doi_tra,KH1299
+"Tôi chuyển khoản rồi mà đơn 10597 vẫn báo chờ thanh toán",thanh_toan,KH1398
+"Tôi quên mật khẩu, số điện thoại ở Đà Lạt đã đổi",tai_khoan,KH1145
+"Tôi muốn đổi giờ nhận đơn 23860 sang cuối tuần",giao_hang,KH1512
+"Đơn 38776 của tôi bao giờ giao tới Vinh?",giao_hang,KH1332
+"Nhờ shop giao váy hoa trước thứ Bảy được không ạ",giao_hang,KH3059
+"Mình lỡ trả tiền áo khoác hai lần, hoàn giúp mình",thanh_toan,KH3156
+"Sao đơn 14280 đi Đà Nẵng mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1326
+"Đổi địa chỉ mặc định sang Thủ Đức giúp tôi",tai_khoan,KH1239
+"Tôi muốn đổi giờ nhận đơn 90369 sang cuối tuần",giao_hang,KH1082
+"Làm sao xóa tài khoản đã tạo ở Biên Hòa",tai_khoan,KH3029
+"Đơn 26576 của tôi bao giờ giao tới Hải Phòng?",giao_hang,KH1353
+"Có trả góp khi mua đèn bàn không?",thanh_toan,KH1310
+"Tài khoản bị khóa từ cuối tuần, mở lại giúp tôi",tai_khoan,KH1095
+"Cần hóa đơn VAT cho mã 58882",thanh_toan,KH3055
+"Tôi nhận sai màu tai nghe, cho tôi trả lại",doi_tra,KH1128
+"Thủ Đức có giao trong ngày không shop",giao_hang,KH3174
+"Mình không đăng nhập được thứ Bảy",tai_khoan,KH3062
+"Kiện hàng 98949 đang ở đâu rồi shop?",giao_hang,KH3038
+"Tài khoản bị khóa từ thứ Bảy, mở lại giúp tôi",tai_khoan,KH1368
+"Ốp lưng không giống hình, mình không lấy nữa",doi_tra,KH3071
+"Trả nồi chiên thì bao lâu nhận lại tiền?",doi_tra,KH1283
+"Đổi địa chỉ mặc định sang Vinh giúp tôi",tai_khoan,KH1492
+"Thẻ bị trừ tiền hai lần cho đơn 29890",thanh_toan,KH1362
+"Có trả góp khi mua ốp lưng không?",thanh_toan,KH1166
+"Nhờ shop giao tai nghe trước tối nay được không ạ",giao_hang,KH3020
+"Nhờ shop giao chuột không dây trước thứ Hai được không ạ",giao_hang,KH3147
+"Phí giao hàng về Cần Thơ là bao nhiêu?",giao_hang,KH1444
+"Không nhận được mã xác nhận từ tuần trước",tai_khoan,KH1348
+"Tôi quên mật khẩu, số điện thoại ở Huế đã đổi",tai_khoan,KH1147
+"Tài khoản bị khóa từ sáng mai, mở lại giúp tôi",tai_khoan,KH1049
+"Thẻ bị trừ tiền hai lần cho đơn 22515",thanh_toan,KH1472
+"Shop gửi lại mã OTP giúp mình, sáng mai chưa thấy",tai_khoan,KH3146
+"Trả balo thì bao lâu nhận lại tiền?",doi_tra,KH1507
+"Nhờ shop giao ốp lưng trước sáng mai được không ạ",giao_hang,KH3066
+"Thẻ bị trừ tiền hai lần cho đơn 38037",thanh_toan,KH1419
+"Tôi muốn đổi giờ nhận đơn 83128 sang cuối tuần",giao_hang,KH1433
+"Đổi địa chỉ mặc định sang Hải Phòng giúp tôi",tai_khoan,KH1271
+"Ví điện tử báo lỗi khi mua váy hoa",thanh_toan,KH1230
+"Tôi chuyển khoản rồi mà đơn 16295 vẫn báo chờ thanh toán",thanh_toan,KH1379
+"Nhờ shop giao váy hoa trước hôm qua được không ạ",giao_hang,KH3122
+"Đổi chuột không dây size lớn hơn có mất phí không?",doi_tra,KH1032
+"Đơn 67485 của tôi bao giờ giao tới Vinh?",giao_hang,KH1377
+"Tôi chuyển khoản rồi mà đơn 49260 vẫn báo chờ thanh toán",thanh_toan,KH1467
+"Thẻ bị trừ tiền hai lần cho đơn 88806",thanh_toan,KH1151
+"Tai nghe bị lỗi, tôi muốn đổi cái khác",doi_tra,KH1108
+"Tôi muốn đổi giờ nhận đơn 18707 sang trưa nay",giao_hang,KH1381
+"Có trả góp khi mua nồi chiên không?",thanh_toan,KH1062
+"Đơn 61005 của tôi bao giờ giao tới Huế?",giao_hang,KH1420
+"Không nhận được mã xác nhận từ sáng mai",tai_khoan,KH1097
+"Không nhận được mã xác nhận từ tối nay",tai_khoan,KH1054
+"Tài khoản bị khóa từ trưa nay, mở lại giúp tôi",tai_khoan,KH1245
+"Sao đơn 61393 đi Cần Thơ mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1408
+"Đổi địa chỉ mặc định sang Huế giúp tôi",tai_khoan,KH1190
+"Đơn 74885 của tôi bao giờ giao tới Hải Phòng?",giao_hang,KH1399
+"Đơn 60614 của tôi bao giờ giao tới Biên Hòa?",giao_hang,KH1199
+"Phí giao hàng về Hải Phòng là bao nhiêu?",giao_hang,KH1218
+"Hải Phòng có giao trong ngày không shop",giao_hang,KH3124
+"Không nhận được mã xác nhận từ trưa nay",tai_khoan,KH1072
+"Tôi nhận sai màu balo, cho tôi trả lại",doi_tra,KH1186
+"Đổi đèn bàn size lớn hơn có mất phí không?",doi_tra,KH1111
+"Tôi quên mật khẩu, số điện thoại ở Hải Phòng đã đổi",tai_khoan,KH1013
+"Không nhận được mã xác nhận từ hôm qua",tai_khoan,KH1141
+"Shipper hẹn giao sáng mai mà không tới",giao_hang,KH3088
+"Phí giao hàng về Đà Nẵng là bao nhiêu?",giao_hang,KH1010
+"Đổi nồi chiên size lớn hơn có mất phí không?",doi_tra,KH1000
+"Quy Nhơn có giao trong ngày không shop",giao_hang,KH3083
+"Shop gửi lại mã OTP giúp mình, trưa nay chưa thấy",tai_khoan,KH3016
+"Đổi địa chỉ mặc định sang Nha Trang giúp tôi",tai_khoan,KH1204
+"Tôi muốn đổi giờ nhận đơn 57857 sang cuối tuần",giao_hang,KH1236
+"Đơn 99172 của tôi bao giờ giao tới Đà Lạt?",giao_hang,KH1500
+"Tai nghe không giống hình, mình không lấy nữa",doi_tra,KH3113
+"Tài khoản bị khóa từ hôm qua, mở lại giúp tôi",tai_khoan,KH1321
+"Tài khoản bị khóa từ tuần trước, mở lại giúp tôi",tai_khoan,KH1007
+"Mình lỡ trả tiền váy hoa hai lần, hoàn giúp mình",thanh_toan,KH3079
+"Thẻ bị trừ tiền hai lần cho đơn 20417",thanh_toan,KH1406
+"Tôi muốn đổi giờ nhận đơn 82519 sang tuần trước",giao_hang,KH1264
+"Phí giao hàng về Nha Trang là bao nhiêu?",giao_hang,KH1020
+"Shop gửi lại mã OTP giúp mình, thứ Bảy chưa thấy",tai_khoan,KH3161
+"Làm sao xóa tài khoản đã tạo ở Đà Lạt",tai_khoan,KH3065
+"Hạn đổi hàng của bình nước là mấy ngày vậy",doi_tra,KH3040
+"Đơn 84367 của tôi bao giờ giao tới Đà Nẵng?",giao_hang,KH1503
+"Tài khoản bị khóa từ tối nay, mở lại giúp tôi",tai_khoan,KH1338
+"Tôi muốn đổi giờ nhận đơn 27580 sang tuần trước",giao_hang,KH1524
+"Ví điện tử báo lỗi khi mua giày chạy bộ",thanh_toan,KH1058
+"Trả áo khoác thì bao lâu nhận lại tiền?",doi_tra,KH1226
+"Sao đơn 31060 đi Hải Phòng mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1043
+"Có trả góp khi mua bình nước không?",thanh_toan,KH1328
+"Tôi quên mật khẩu, số điện thoại ở Nha Trang đã đổi",tai_khoan,KH1124
+"Tôi chuyển khoản rồi mà đơn 59407 vẫn báo chờ thanh toán",thanh_toan,KH1392
+"Kiện hàng 27833 đang ở đâu rồi shop?",giao_hang,KH3162
+"Tôi nhận sai màu chuột không dây, cho tôi trả lại",doi_tra,KH1430
+"Nồi chiên bị lỗi, tôi muốn đổi cái khác",doi_tra,KH1491
+"Phí giao hàng về Thủ Đức là bao nhiêu?",giao_hang,KH1155
+"Ví điện tử báo lỗi khi mua balo",thanh_toan,KH1139
+"Tôi chuyển khoản rồi mà đơn 84596 vẫn báo chờ thanh toán",thanh_toan,KH1046
+"Sao đơn 65089 đi Nha Trang mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1497
+"Phí giao hàng về Huế là bao nhiêu?",giao_hang,KH1373
+"Thẻ bị trừ tiền hai lần cho đơn 67787",thanh_toan,KH1163
+"Tôi nhận sai màu váy hoa, cho tôi trả lại",doi_tra,KH1004
+"Kiện hàng 31645 đang ở đâu rồi shop?",giao_hang,KH3178
+"Tôi muốn đổi giờ nhận đơn 89354 sang trưa nay",giao_hang,KH1457
+"Phí giao hàng về Quy Nhơn là bao nhiêu?",giao_hang,KH1136
+"Đơn 74697 của tôi bao giờ giao tới Huế?",giao_hang,KH1371
+"Shipper hẹn giao thứ Bảy mà không tới",giao_hang,KH3012
+"Thẻ bị trừ tiền hai lần cho đơn 81903",thanh_toan,KH1365
+"Sao đơn 96563 đi Cần Thơ mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1435
+"Sao đơn 21512 đi Đà Lạt mà ba ngày chưa thấy shipper gọi?",giao_hang,KH1448
+"Đổi địa chỉ mặc định sang Biên Hòa giúp tôi",tai_khoan,KH1527
+"Mình mua đèn bàn bị rách, shop xử lý giúp",doi_tra,KH3011
+"Đơn 85468 của tôi bao giờ giao tới Huế?",giao_hang,KH1344
+"Thẻ bị trừ tiền hai lần cho đơn 14253",thanh_toan,KH1160
+"Ví điện tử báo lỗi khi mua bình nước",thanh_toan,KH1080
+"Shop gửi lại mã OTP giúp mình, tối nay chưa thấy",tai_khoan,KH3116
+"Có trả góp khi mua giày chạy bộ không?",thanh_toan,KH1359
+"Chuột không dây bị lỗi, tôi muốn đổi cái khác",doi_tra,KH1478
+"Trả ốp lưng thì bao lâu nhận lại tiền?",tai_khoan,KH1212
