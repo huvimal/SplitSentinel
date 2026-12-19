@@ -1,0 +1,70 @@
+:root { --ink: #101a3f; --soft: #545d80; --blue: #2447d6; --coral: #ff7d6b; --coral-ink: #b02a16; --line: #d5d9ea; color-scheme: light; font: 400 1.04rem/1.5 'Familjen Grotesk Variable', sans-serif; color: var(--ink); background: #fff }
+* { box-sizing: border-box }
+body { margin: 0 }
+button, input, select { font: inherit; color: inherit }
+button { cursor: pointer; background: none; border: 2px solid currentColor; border-radius: 99px; padding: .35rem 1.1rem; font-weight: 600 }
+h1, h2, p, ul, ol, dl, dd { margin: 0; padding: 0 }
+ul, ol { list-style: none }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px }
+.link { border: 0; border-radius: 0; padding: .3rem 0; text-decoration: underline; text-underline-offset: .2em; font-weight: 500 }
+.solid { background: var(--ink); color: #fff; border-color: var(--ink) }
+header, main { padding: 0 clamp(1rem, 4vw, 2.5rem) }
+.bar { display: flex; justify-content: space-between; align-items: center; padding-top: 1rem }
+h1 { font-size: clamp(2.3rem, 6vw, 4.4rem); line-height: 1.02; letter-spacing: -.035em; font-weight: 700; margin: 1.6rem 0 .7rem }
+.lead { font-size: 1.15rem; max-width: 56ch; color: var(--soft) }
+
+/* Two halves that should have nothing in common. Every thread across the gap is a leak. */
+.split { display: grid; grid-template-columns: 1fr minmax(12rem, 1.1fr) 1fr; min-height: 19rem; margin-top: 2rem }
+.half { padding: 1.6rem clamp(1rem, 4vw, 2.5rem); display: flex; flex-direction: column; align-items: flex-start; gap: .8rem; min-width: 0; overflow-wrap: anywhere }
+.half h2 { font-size: 2.4rem; line-height: 1; letter-spacing: -.02em }
+.half button { margin-top: auto }
+.train { background: var(--blue); color: #fff }
+.test { background: var(--coral); text-align: right; align-items: flex-end }
+.train :focus-visible { outline-color: #fff }
+.over { filter: brightness(1.15) }
+.gap { position: relative; display: grid; place-items: center }
+.gap svg { position: absolute; inset: 0; width: 100%; height: 100% }
+.gap path { fill: none; stroke: var(--ink); stroke-width: 1.5; vector-effect: non-scaling-stroke; opacity: .5 }
+.verdict { position: relative; background: #fff; padding: .6rem 1rem; font-weight: 700; font-size: 1.3rem; line-height: 1.2; text-align: center; max-width: 14rem; border-radius: 6px }
+.verdict.bad { box-shadow: 0 0 0 2px var(--ink) }
+.problem { text-align: center; color: var(--coral-ink); font-weight: 600; padding: 1rem }
+
+.settings { display: flex; flex-wrap: wrap; gap: .8rem 1.8rem; padding: 1.3rem 0; border-bottom: 1px solid var(--line) }
+.settings label { display: grid; gap: .2rem; font-size: .94rem; color: var(--soft) }
+.settings label:last-child { display: block }
+.settings b { color: var(--ink) }
+select { border: 1.5px solid var(--line); border-radius: 6px; padding: .35rem .5rem; background: #fff; color: var(--ink); max-width: 12rem }
+input[type=range] { display: block; width: 15rem; accent-color: var(--blue); margin-top: .45rem }
+.saves { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.6rem }
+main section { margin-top: 2.4rem }
+main h2 { font-size: 1.6rem; letter-spacing: -.015em }
+main h2 span { color: var(--soft); font-weight: 400 }
+.hint { color: var(--soft); max-width: 70ch }
+.pairs { margin: .9rem 0 .4rem }
+.pairs li { display: grid; grid-template-columns: 1fr 7.5rem 1fr; gap: 1rem; padding: .8rem 0; border-top: 1px solid var(--line) }
+.pairs p { overflow-wrap: anywhere }
+.pairs .left { border-left: 5px solid var(--blue); padding-left: .9rem }
+.pairs .right { border-right: 5px solid var(--coral); padding-right: .9rem; text-align: right }
+.pairs .mid { text-align: center; align-self: center; font-size: .94rem; color: var(--soft) }
+small { display: block; font: .8rem 'Noto Sans Mono Variable', monospace; color: var(--soft) }
+em { display: block; font-style: normal; font-weight: 700; color: var(--coral-ink) }
+.groups li, .extra li { padding: .5rem 0; border-top: 1px solid var(--line) }
+.groups, .extra { margin-top: .7rem }
+dl { max-width: 60rem; margin-top: 1rem; display: grid; gap: .7rem }
+dl div { display: grid; grid-template-columns: 12rem 1fr; align-items: center; gap: 1rem }
+dt { font-weight: 600 }
+dd { display: grid; grid-template-columns: 1fr 4.4rem; gap: .8rem; align-items: center; font-weight: 700; font-variant-numeric: tabular-nums }
+.meter { background: #eceefa; height: 1.1rem; border-radius: 0 4px 4px 0 }
+.meter span { display: block; height: 100%; background: var(--blue); border-radius: 0 4px 4px 0 }
+footer { margin: 3rem 0; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--soft) }
+footer a { color: var(--ink) }
+@media (max-width: 44rem) {
+  .split { grid-template-columns: 1fr 1fr; grid-template-rows: auto 9rem }
+  .gap { grid-area: 2 / 1 / 3 / 3 }
+  .half { min-height: 11rem; padding: 1.1rem 1rem }
+  .half h2 { font-size: 1.9rem }
+  .pairs li { grid-template-columns: 1fr; gap: .3rem }
+  .pairs .mid { text-align: left; order: 3 }
+  .pairs .right { text-align: left; border-right: 0; border-left: 5px solid var(--coral); padding: 0 0 0 .9rem }
+  dl div { grid-template-columns: 1fr; gap: .1rem }
+}
